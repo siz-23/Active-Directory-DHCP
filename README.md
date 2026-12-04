@@ -15,4 +15,16 @@ Once the VM server was up, I changed the name of the device from WIN something t
 4. Set the IP address, subnet, and DNS to point to itself
 5. Run ipconfig /all to see if the changes were made
 
+<img width="649" height="452" alt="image" src="https://github.com/user-attachments/assets/f4e19b6e-8907-40e6-aca8-ec2cc879a5a4" />
 
+## Phase 2: Installing Active Directory Domain Services
+
+<img width="510" height="398" alt="image" src="https://github.com/user-attachments/assets/682598b9-61c6-4d42-a8cf-ecdaa17f632c" />
+
+<img width="544" height="410" alt="image" src="https://github.com/user-attachments/assets/6147c6b9-06b1-481a-b67c-46420bdce411" />
+Promoting DC1 to the primary Domain Controller
+
+Issues:
+DNS was not showing the A record. Fixed with ipconfig /registerdns and Restart-Service netlogon in PowerShell.
+
+## Phase 3: DHCP
